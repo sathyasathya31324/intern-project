@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gallery</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+    }
+
+    /* Navbar */
+
+    .navbar{
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);
+      padding:15px 50px;
+    }
+
+    .navbar-brand{
+      color:#ff3c00 !important;
+      font-size:32px;
+      font-weight:bold;
+      letter-spacing:2px;
+    }
+
+    .nav-link{
+      color:white !important;
+      margin-left:20px;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    .nav-link:hover{
+      color:#ff3c00 !important;
+    }
+
+    /* Hero Section */
+
+    .gallery-hero{
+      height:60vh;
+      background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1400') center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      position:relative;
+      text-align:center;
+    }
+
+    .gallery-hero::before{
+      content:'';
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .gallery-content{
+      position:relative;
+      z-index:1;
+    }
+
+    .gallery-content h1{
+      font-size:70px;
+      font-weight:bold;
+    }
+
+    .gallery-content p{
+      margin-top:15px;
+      font-size:20px;
+      color:#ddd;
+    }
+
+    /* Gallery Section */
+
+    .gallery{
+      padding:80px 0;
+    }
+
+    .gallery img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border-radius:20px;
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* Features */
+
+    .features{
+      padding:60px 0;
+    }
+
+    .feature-box{
+      background:#1b1b1b;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.4s;
+      height:100%;
+    }
+
+    .feature-box:hover{
+      transform:translateY(-10px);
+    }
+
+    .feature-box h3{
+      margin-top:20px;
+      color:#ff3c00;
+    }
+
+    .feature-box p{
+      color:#aaa;
+      margin-top:10px;
+      line-height:28px;
+    }
+
+    /* Footer */
+
+    footer{
+      background:black;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    footer p{
+      margin:0;
+      color:#aaa;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container-fluid">
+
+      <a class="navbar-brand" href="index.html">HYPERCARS</a>
+
+      <button class="navbar-toggler bg-light"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+
+        <ul class="navbar-nav">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="cars.html">Cars</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="gallery-hero">
+
+    <div class="gallery-content">
+
+      <h1>Hypercar Gallery</h1>
+
+      <p>
+        Explore the world's most luxurious and powerful cars.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Gallery Images -->
+
+  <section class="gallery container">
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200">
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200">
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1200">
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200">
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1200">
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1200">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Features -->
+
+  <section class="features container">
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+
+        <div class="feature-box">
+
+          <h3>Luxury Design</h3>
+
+          <p>
+            Premium interiors and futuristic styling
+            built for ultimate comfort.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="feature-box">
+
+          <h3>Extreme Speed</h3>
+
+          <p>
+            Hypercars engineered with world-class
+            performance and top speed.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="feature-box">
+
+          <h3>Advanced Technology</h3>
+
+          <p>
+            AI-powered systems and modern engineering
+            redefine driving experience.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2026 Hypercars | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

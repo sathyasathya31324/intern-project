@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+   </head>
+<body bgcolor="pink">
+
+  <nav align="center">
+
+    <a href="{% url 'about' %}">About</a> 
+    <a href="{% url 'contact' %}">Contact</a> 
+    <a href="{% url 'services' %}">Services</a> 
+    <a href="{% url 'table' %}">table</a> 
+     <a href="{% url 'test' %}">test</a> 
+
+
+
+    </nav>
+
+    <div class="box">
+
+        <h1> Welcome </h1>
+
+        <p>My Django Stylish Website </p>
+
+        <form>
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email">
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>                       
